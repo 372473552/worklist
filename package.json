@@ -1,0 +1,23 @@
+{
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "node scripts/server.mjs",
+    "start": "node scripts/server.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "docx": "latest",
+    "file-saver": "latest",
+    "lucide-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {
+    "@types/file-saver": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "projects": [
+    {
+      "id": "project-ce921dff-9c6e-48b2-9131-a4b89a25edf2",
+      "name": "使用调研",
+      "parentId": "project-82150ccd-57a2-4ebc-9a13-11bb80c25a61",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-06-02T02:56:44.108Z"
+    },
+    {
+      "id": "project-82150ccd-57a2-4ebc-9a13-11bb80c25a61",
+      "name": "二三维系统建设",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-06-02T02:56:15.261Z"
+    },
+    {
+      "id": "project-1183282a-ab07-4bfa-b14f-2265aeef4924",
+      "name": "其他杂项工作",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-06-02T01:47:42.230Z"
+    },
+    {
+      "id": "project-3391840b-6500-49f5-9a51-de8cdf128de0",
+      "name": "构力系统验收",
+      "parentId": "project-44f68186-72c4-48c8-80f9-afe27b3b67d4",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-05-29T06:22:42.677Z"
+    },
+    {
+      "id": "project-44f68186-72c4-48c8-80f9-afe27b3b67d4",
+      "name": "构力系统建设",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-06-01T09:47:30.621Z"
+    },
+    {
+      "id": "project-73dda5a0-330b-4904-8994-ca364afbdd18",
+      "name": "勘察系统验收",
+      "color": "#2563eb",
+      "status": "active",
+      "createdAt": "2026-05-29T06:22:52.303Z"
+    }
+  ],
+  "workItems": [
+    {
+      "title": "做一个关于广设数字平台的使用调研",
+      "projectId": "project-ce921dff-9c6e-48b2-9131-a4b89a25edf2",
+      "date": "2026-06-02",
+      "startTime": "",
+      "endTime": "",
+      "status": "done",
+      "priority": "medium",
+      "note": "已完成调研报告，向陈雅莉搜集调查人员名单，在问卷星中发布调查问卷",
+      "nextPlanDate": "",
+      "id": "work-375a2954-e771-4a95-ace7-1f0defa4d910",
+      "createdAt": "2026-06-02T02:57:16.990Z",
+      "updatedAt": "2026-06-03T07:53:48.737Z"
+    },
+    {
+      "title": "写一份关于项目验收请示",
+      "projectId": "project-3391840b-6500-49f5-9a51-de8cdf128de0",
+      "date": "2026-06-03",
+      "startTime": "",
+      "endTime": "",
+      "status": "todo",
+      "priority": "medium",
+      "note": "",
+      "nextPlanDate": "",
+      "id": "work-6d379916-fa1b-49f1-85be-280ed334464c",
+      "createdAt": "2026-06-03T02:48:47.285Z",
+      "updatedAt": "2026-06-03T02:48:47.285Z"
+    },
+    {
+      "title": "就收到的项目验收意见书事宜组织经营部沟通会议，约李部沟通",
+      "projectId": "project-3391840b-6500-49f5-9a51-de8cdf128de0",
+      "date": "2026-06-02",
+      "startTime": "",
+      "endTime": "",
+      "status": "done",
+      "priority": "medium",
+      "note": "沟通后再次让经营部对《附件一：经营管理模块验收三方复核查验报告》上做确认，只对会议中的内容进行确认是否如实记录。签字确认即可。",
+      "nextPlanDate": "2026-06-03",
+      "id": "work-3d621681-6f78-4e2d-95c6-b2313be87100",
+      "createdAt": "2026-06-02T01:46:08.010Z",
+      "updatedAt": "2026-06-03T02:46:54.806Z"
+    },
+    {
+      "title": "蔡部提出修改图纸审查的提醒弹框",
+      "projectId": "project-1183282a-ab07-4bfa-b14f-2265aeef4924",
+      "date": "2026-06-02",
+      "startTime": "",
+      "endTime": "",
+      "status": "done",
+      "priority": "medium",
+      "note": "",
+      "nextPlanDate": "2026-06-03",
+      "id": "work-6aabb1ca-0361-4ecf-bc17-aca4410ef223",
+      "createdAt": "2026-06-02T08:17:59.237Z",
+      "updatedAt": "2026-06-02T08:26:35.507Z"
+    },
+    {
+      "title": "项目立项流程测试",
+      "projectId": "project-1183282a-ab07-4bfa-b14f-2265aeef4924",
+      "date": "2026-06-02",
+      "startTime": "",
+      "endTime": "",
+      "status": "todo",
+      "priority": "medium",
+      "note": "",
+      "nextPlanDate": "",
+      "id": "work-f7500aa1-c765-4c89-a454-9ed00f9cb216",
+      "createdAt": "2026-06-02T02:28:23.402Z",
+      "updatedAt": "2026-06-02T02:28:23.402Z"
+    },
+    {
+      "title": "许工绩效填报",
+      "projectId": "project-1183282a-ab07-4bfa-b14f-2265aeef4924",
+      "date": "2026-06-02",
+      "startTime": "",
+      "endTime": "",
+      "status": "todo",
+      "priority": "medium",
+      "note": "",
+      "nextPlanDate": "",
+      "id": "work-b472a1a7-9d9d-46e5-8526-de4df340e89c",
+      "createdAt": "2026-06-02T01:48:02.402Z",
+      "updatedAt": "2026-06-02T01:48:02.402Z"
+    },
+    {
+      "title": "将试运行验收报告和三方查验报告发给构力和经营部确认并反馈签字时间",
+      "projectId": "project-3391840b-6500-49f5-9a51-de8cdf128de0",
+      "date": "2026-05-29",
+      "startTime": "",
+      "endTime": "",
+      "status": "done",
+      "priority": "medium",
+      "note": "",
+      "nextPlanDate": "",
+      "id": "work-b7724153-3751-4612-8d94-97b6d52b46a3",
+      "createdAt": "2026-05-29T06:25:35.941Z",
+      "updatedAt": "2026-05-29T06:25:44.829Z"
+    }
+  ],
+  "reports": []
+}
